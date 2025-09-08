@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/layoutFoodContainer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".PolicyActivity">
+
+    <LinearLayout
+        android:id="@+id/linerLayoutContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/image_back"
+            android:layout_width="60dp"
+            android:layout_height="30dp"
+            android:layout_gravity="center"
+            app:srcCompat="@drawable/back" />
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/poppins_bold"
+            android:gravity="center"
+            android:text="Chính Sách và Bảo Mật của BestFood"
+            android:textAlignment="center"
+            android:textAllCaps="true"
+            android:textColor="@color/dark_orange"
+            android:textSize="25sp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/linerLayoutContainer">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/textView7"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginVertical="5dp"
+                android:fontFamily="@font/poppins_regular"
+                android:text="BestFood cam kết mang đến trải nghiệm an toàn, tin cậy và bảo mật cho tất cả người dùng khi sử dụng ứng dụng của chúng tôi để khám phá các món ăn đa dạng. Với tôn chỉ bảo vệ quyền riêng tư, BestFood đã xây dựng một chính sách bảo mật rõ ràng và chặt chẽ nhằm bảo vệ thông tin cá nhân và sở thích ẩm thực của người dùng."
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/textView8"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginVertical="10dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="1. Thu thập và sử dụng thông tin"
+                android:textAllCaps="false"
+                android:textColor="@color/black"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/textView9"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginVertical="5dp"
+                android:fontFamily="@font/poppins_regular"
+                android:text="Ứng dụng BestFood thu thập thông tin cơ bản của người dùng, như tên, email, số điện thoại và sở thích ăn uống, nhằm cung cấp trải nghiệm được cá nhân hóa và giới thiệu các món ăn phù hợp với từng người dùng. Chúng tôi cũng ghi nhận các tương tác của người dùng với ứng dụng để cải thiện dịch vụ và tối ưu hóa trải nghiệm khám phá ẩm thực."
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/textView11"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginVertical="10dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="2. Bảo mật thông tin cá nhân"
+                android:textAllCaps="false"
+                android:textColor="@color/black"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/textView12"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginVertical="5dp"
+                android:fontFamily="@font/poppins_regular"
+                android:text="BestFood áp dụng các biện pháp bảo mật hiện đại, bao gồm mã hóa dữ liệu và tường lửa, để đảm bảo thông tin cá nhân của người dùng luôn an toàn. Thông tin cá nhân của người dùng được sử dụng nội bộ và không chia sẻ với bên thứ ba khi chưa có sự đồng ý của người dùng, trừ các trường hợp yêu cầu pháp lý."
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/textView13"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginVertical="10dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="3. Quyền riêng tư về sở thích ăn uống"
+                android:textAllCaps="false"
+                android:textColor="@color/black"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/textView14"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginVertical="5dp"
+                android:fontFamily="@font/poppins_regular"
+                android:text="Sở thích ăn uống của người dùng chỉ được sử dụng để mang lại trải nghiệm tốt nhất, ví dụ như đề xuất món ăn hoặc nhà hàng phù hợp, và không được công khai trên ứng dụng hoặc chia sẻ với bên thứ ba mà không có sự đồng ý từ người dùng."
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/textView15"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginVertical="10dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="4. Kiểm soát và chỉnh sửa thông tin cá nhân"
+                android:textAllCaps="false"
+                android:textColor="@color/black"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/textView16"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginVertical="5dp"
+                android:fontFamily="@font/poppins_regular"
+                android:text="Người dùng có quyền truy cập, chỉnh sửa hoặc xóa thông tin cá nhân qua phần hồ sơ cá nhân trên ứng dụng BestFood. Ngoài ra, người dùng cũng có thể yêu cầu ngừng sử dụng dữ liệu cá nhân cho các mục đích quảng cáo hoặc tiếp thị."
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/textView17"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginVertical="10dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="5. Minh bạch và trách nhiệm với bên thứ ba"
+                android:textAllCaps="false"
+                android:textColor="@color/black"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/textView18"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginVertical="5dp"
+                android:fontFamily="@font/poppins_regular"
+                android:text="Chúng tôi hợp tác với các đối tác uy tín nhằm mang đến dịch vụ đa dạng và phong phú, nhưng không chia sẻ dữ liệu nhận dạng cá nhân của người dùng với bên thứ ba mà không có sự đồng ý của họ."
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/textView19"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginVertical="10dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="6. Cập nhật và thay đổi chính sách"
+                android:textAllCaps="false"
+                android:textColor="@color/black"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/textView20"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginVertical="5dp"
+                android:fontFamily="@font/poppins_regular"
+                android:text="BestFood có quyền cập nhật chính sách bảo mật để phù hợp với các yêu cầu pháp lý hoặc nâng cao trải nghiệm ứng dụng. Chúng tôi sẽ thông báo đến người dùng về bất kỳ thay đổi nào thông qua email hoặc ứng dụng."
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/textView21"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginVertical="10dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="7. Liên hệ và hỗ trợ"
+                android:textAllCaps="false"
+                android:textColor="@color/black"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/textView22"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="20dp"
+                android:layout_marginVertical="5dp"
+                android:fontFamily="@font/poppins_regular"
+                android:text="Người dùng có thể liên hệ với BestFood qua email hoặc hỗ trợ khách hàng trong ứng dụng nếu có bất kỳ câu hỏi hoặc yêu cầu nào liên quan đến bảo mật.  Với cam kết bảo mật và chính sách minh bạch, BestFood hy vọng trở thành ứng dụng đáng tin cậy trong hành trình khám phá ẩm thực của người dùng."
+                android:textColor="@color/black"
+                android:textSize="16sp" />
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

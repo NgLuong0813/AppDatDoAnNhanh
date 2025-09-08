@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">BestFoodApp</string>
+    <string name="nhaptendangki">Nhập Tên Đăng Kí</string>
+    <string name="nhaptaikhoan">Nhập tài khoản</string>
+    <string name="nhapsodienthoai">Nhập Số Điện Thoại</string>
+    <string name="nhapmatkhau">Nhập mật khẩu</string>
+    <string name="nhaplaimatkhau">Nhập lại mật khẩu</string>
+    <string name="dangki">Đăng kí</string>
+    <string name="dangnhap">Đăng nhập</string>
+    <string name="bandacotaikhoan">Bạn đã có tài khoản? Đăng nhập ngay</string>
+    <string name="banchuacotaikhoan">Bạn chưa có tài khoản? Đăng kí ngay</string>
+    <string name="dangnhapcogachchan"><u>Đăng nhập</u></string>
+    <string name="luumonan">Đã lưu thông tin món ăn</string>
+    <string name="thongtindatontai">Thông tin món ăn đã tồn tại trong Yêu Thích.</string>
+    <string name="thongtindaxoa">Món ăn nay đã bị xóa khỏi mục Yêu Thích.</string>
+
+    <string-array name="gioitinh">
+        <item>Nam</item>
+        <item>Nữ</item>
+        <item>Khác</item>
+    </string-array>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/dangnhap"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingHorizontal="@dimen/activity_horizontal_margin"
+    android:paddingVertical="@dimen/activity_vertical_margin"
+    tools:context="com.hugnh26n10ne.bestfoodapp.DangNhapActivity">
+
+    <TextView
+        android:id="@+id/textView6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="28dp"
+        android:text="Made by HUG"
+        android:layout_centerHorizontal="true"
+        android:textColor="@color/light_gray"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageView
+        android:id="@+id/imageView10"
+        android:layout_width="256dp"
+        android:layout_height="241dp"
+        android:layout_centerHorizontal="true"
+        android:layout_margin="@dimen/size20dp"
+        android:background="@drawable/logo" />
+
+
+    <EditText
+        android:id="@+id/edtUsername"
+        android:layout_width="275dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/imageView10"
+        android:layout_alignStart="@+id/imageView10"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="@dimen/size10dp"
+        android:background="@drawable/bg_input_1"
+        android:drawablePadding="25dp"
+        android:fontFamily="@font/poppins_regular"
+        android:gravity="center_vertical"
+        android:hint="@string/nhaptaikhoan"
+        android:padding="@dimen/size10dp"
+        android:singleLine="true"
+        android:textColor="@color/black"
+        android:textColorHint="@color/gray"
+        android:textSize="15sp"
+        app:drawableLeftCompat="@drawable/username" />
+
+    <EditText
+        android:id="@+id/edtPassword"
+        android:layout_width="275dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/edtUsername"
+        android:layout_alignStart="@+id/edtUsername"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_input_1"
+        android:drawablePadding="25dp"
+        android:fontFamily="@font/poppins_regular"
+        android:hint="@string/nhapmatkhau"
+        android:inputType="text"
+        android:padding="@dimen/size10dp"
+        android:password="true"
+        android:singleLine="true"
+        android:textColor="@color/black"
+        android:textColorHint="@color/gray"
+        android:textSize="15sp"
+        app:drawableLeftCompat="@drawable/password"
+        tools:ignore="Deprecated" />
+
+    <Button
+        android:id="@+id/btnDangNhap"
+        android:layout_width="230dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/edtPassword"
+        android:layout_alignStart="@+id/edtPassword"
+        android:layout_alignEnd="@+id/edtPassword"
+        android:layout_marginTop="85dp"
+        android:layout_centerHorizontal="true"
+        android:background="@drawable/bg_button_2"
+        android:fontFamily="@font/poppins_bold"
+        android:text="@string/dangnhap"
+        android:textAlignment="center"
+        android:textAllCaps="true"
+        android:textColor="@color/white"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/dangKiQuaText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/btnDangNhap"
+        android:layout_alignStart="@+id/imageView10"
+        android:layout_centerHorizontal="true"
+        android:layout_marginStart="1dp"
+        android:layout_marginTop="30dp"
+        android:fontFamily="@font/poppins_regular"
+        android:padding="@dimen/size10dp"
+        android:text="@string/banchuacotaikhoan"
+        android:textColor="@color/gray"
+        android:textSize="15sp" />
+
+    <ImageView
+        android:id="@+id/btn_show"
+        android:layout_width="22dp"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/edtPassword"
+        android:layout_alignEnd="@+id/edtPassword"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="8dp"
+        android:background="@drawable/hide" />
+
+    <CheckBox
+        android:id="@+id/cbx_NhoMatKhau"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/edtPassword"
+        android:layout_alignStart="@+id/edtPassword"
+        android:layout_marginStart="0dp"
+        android:layout_marginTop="13dp"
+        android:checked="true"
+        android:clickable="true"
+        android:duplicateParentState="false"
+        android:fontFamily="@font/poppins_regular"
+        android:text="Nhớ mật khẩu"
+        android:textSize="15sp" />
+
+
+</RelativeLayout>

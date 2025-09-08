@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/homeFragment"
+        android:enabled="true"
+        android:checked="true"
+        android:icon="@drawable/home"
+        android:title="Home"
+        />
+    <item android:title="Yêu Thích"
+        android:id="@+id/yeuThichFragment"
+        android:icon="@drawable/love"
+        android:checked="true"
+        android:enabled="true"
+        />
+    <item android:title="Đăng Tải"
+        android:id="@+id/dangTaiFragment"
+        android:icon="@drawable/upload"
+        android:enabled="true"
+        />
+    <item android:title="Danh Mục"
+        android:id="@+id/danhMucFragment"
+        android:icon="@drawable/category"
+        android:enabled="true"
+        />
+    <item android:title="Cá Nhân"
+        android:id="@+id/caNhanFragment"
+        android:icon="@drawable/profile"
+        android:enabled="true"
+        />
+</menu>
